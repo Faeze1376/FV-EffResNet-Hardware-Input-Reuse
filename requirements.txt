@@ -1,0 +1,2 @@
+# Python 3.11; measured toolchain: Vivado 2022.2
+numpy==2.4.6

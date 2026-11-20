@@ -1,0 +1,73 @@
+{
+  "scope": "Archived real-IP AXI simulation and post-route reports; no physical board measurement; no new synthesis or inference run for packaging.",
+  "part": "xc7z020clg400-1",
+  "clock_mhz": 40,
+  "operators": 123,
+  "lanes": 2,
+  "shared_source_and_data_sha256": {
+    "data/mmcbnu/network_memory.hex": "740039bee17878817c6417df57dcf85d8a6a196cfe042637981bf74778ef88c7",
+    "data/mmcbnu/weights_packed.mem": "fea92f8d52a8174ca9c4b206b0382dbd50e67b61fe93f47fee764310a30c609f",
+    "data/mmcbnu/logits.hex": "1cbb0f059866d9f9c3b954ee46d416bd346c44d28a58cd996deb1f36c04f0e2c",
+    "data/mmcbnu/operator_reference.hex": "d068dc108b042b35e9aeafc1c9fede7097826034371f44cc72aa6864969aabc0",
+    "rtl/axi_word_bridge.vhd": "4776136e3f4d862b9a5d32f5be373a0eb43ed4f2218b4c1563053a1881580268",
+    "rtl/control_registers.vhd": "08e10f5c3c9131ddea467b201658d06d29f123000e67f49581ede2a757cca7c5",
+    "rtl/floating_alu.vhd": "21b6f9d8776831f1a9efab93f413efd9ad2bc5fe328fbad5edfb7dd40db47a7c",
+    "rtl/input_quantizer.vhd": "9b84ad6219e970faaeba04284e14f9b910a6ac2a21974a02416d5f371ca97a83",
+    "rtl/mac_engine.vhd": "3dfd3e4f7321b571065ffb383435486517265dd9ccd2ecec8a459212c3112f62",
+    "rtl/manual_accelerator.vhd": "4e8c20f9c37893bd0676589fc3c33674cfd693032c721038b03d12af4bc7cd4b",
+    "rtl/manual_accelerator_bd.vhd": "47917c6baac0effedbae3d2aba31024d63871f34f55c7afd6ba31716758b2a4d",
+    "rtl/manual_network.vhd": "bdd316f288192a1a80e98169ac22906025a44d0cb07c2455f3532f0f1f5008fd",
+    "rtl/network_arithmetic.vhd": "4f6f36efdcc5e83bde551a943afdcb1316fc9845a95dbed88979e6b663a6573f",
+    "rtl/network_program.vhd": "56af4b9ed22feb7ead6f1844865c64116b8032a7259bc6a03295ec28a2dd6432",
+    "rtl/network_weights.vhd": "9877728c9c062831592938cc87bb2f1f29a511d7435efb1d89db37b82330b03d",
+    "rtl/numeric_contract.vhd": "d731450ac11c59f8dfd1a7e3f6cc94568f62a1c05589bc9bf59c18893cf6c463",
+    "rtl/retained_code_cache.vhd": "4d1722487df433851edd331a926f503435894359ecdac2240d42d466d0594458"
+  },
+  "baseline": {
+    "simulation": {
+      "cycles": 71065732,
+      "modeled_seconds_at_40mhz": 1.7766433,
+      "class": 184,
+      "bit_exact_logits": 600,
+      "axi_reads": 1385920,
+      "axi_writes": 1233205,
+      "log_sha256": "a7d0941a4cb8a4eb3e32f02f6330a5c685c83bc95eba668181bd4f73ecc582ad"
+    },
+    "board": {
+      "clock_mhz": 40.0,
+      "setup_slack_ns": 1.184,
+      "hold_slack_ns": 0.042,
+      "resources": {
+        "Slice LUTs": 9077.0,
+        "Slice Registers": 6353.0,
+        "Block RAM Tile": 128.5,
+        "DSPs": 61.0
+      }
+    }
+  },
+  "input_reuse": {
+    "simulation": {
+      "cycles": 69696952,
+      "modeled_seconds_at_40mhz": 1.7424238,
+      "class": 184,
+      "bit_exact_logits": 600,
+      "axi_reads": 1255540,
+      "axi_writes": 1233205,
+      "log_sha256": "e9b7457ca70b52a0da019f432ebfbbe5075fd10339680d387085c3bf9d6ee146"
+    },
+    "board": {
+      "clock_mhz": 40.0,
+      "setup_slack_ns": 1.01,
+      "hold_slack_ns": 0.02,
+      "resources": {
+        "Slice LUTs": 9054.0,
+        "Slice Registers": 6361.0,
+        "Block RAM Tile": 128.5,
+        "DSPs": 67.0
+      }
+    }
+  },
+  "cycle_reduction_pct": 1.9260759883539924,
+  "off_cycles_over_on_cycles": 1.0196390223779084,
+  "axi_reads_saved": 130380
+}

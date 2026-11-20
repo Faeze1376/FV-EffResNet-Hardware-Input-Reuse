@@ -1,0 +1,7 @@
+{
+  "pid": 18452,
+  "started": "2026-10-12T20:02:15.2512934+03:30",
+  "script": "<ARCHIVED_REUSE>\\scripts\\test_manual_system_final_contract_20261012.tcl",
+  "report_directory": "<ARCHIVED_REUSE>\\reports\\final_contract_20261012",
+  "purpose": "Full final-RTL AXI real-IP simulation, 123 operators and 600 bit-exact final logits"
+}

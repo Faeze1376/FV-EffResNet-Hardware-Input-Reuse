@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "operators": 123,
+  "predicted_class": 184,
+  "bit_exact_final_scores": 600,
+  "cycles": 69696952,
+  "clock_mhz": 40,
+  "simulation_derived_core_seconds": 1.7424238,
+  "axi_reads": 1255540,
+  "axi_writes": 1233205,
+  "source_files_checked": 26,
+  "source_hashes_unchanged": true,
+  "changed_files": [],
+  "errors": [],
+  "scope": "Final corrected RTL; one MMCBNU input; full AXI system with real Vivado floating-point IP simulation; not physical-board measurement",
+  "log_path": "<ARCHIVED_REUSE>\\reports\\final_contract_20261012\\vivado.log"
+}

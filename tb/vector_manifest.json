@@ -1,0 +1,6 @@
+{
+  "quantization_vectors": 10438,
+  "mac_packets": 300,
+  "seed": 20261010,
+  "oracle": "NumPy float32 multiplication followed by ties-to-even saturation; independent Python integer dot products"
+}

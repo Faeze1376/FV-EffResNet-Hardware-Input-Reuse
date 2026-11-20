@@ -1,0 +1,28 @@
+scope	Post-route PL timing; no physical board measurement
+routed_fully	1
+errors_in_routes	0
+setup_slack_ns	1.010
+setup_failing_endpoints	0
+setup_checked_endpoints	20451
+hold_slack_ns	0.020
+hold_failing_endpoints	0
+hold_checked_endpoints	20451
+pulse_width_slack_ns	11.250
+pulse_width_failing_endpoints	0
+pulse_width_checked_endpoints	6784
+coverage_no_clock	0
+coverage_constant_clock	0
+coverage_pulse_width_clock	0
+coverage_unconstrained_internal_endpoints	0
+coverage_no_input_delay	0
+coverage_no_output_delay	0
+coverage_multiple_clock	0
+coverage_generated_clocks	0
+coverage_loops	0
+coverage_partial_input_delay	0
+coverage_partial_output_delay	0
+coverage_latch_loops	0
+core_clock_periods_ns	25.000
+severe_drc_violations	0
+status	passed
+issues	

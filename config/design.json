@@ -1,0 +1,8 @@
+{
+  "variant": "input_reuse",
+  "reuse": true,
+  "lanes": 2,
+  "cache_codes": 39936,
+  "clock_mhz": 40,
+  "operators": 123
+}

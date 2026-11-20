@@ -1,0 +1,864 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Mon Oct 12 20:02:19 2026
+# Process ID: 23232
+# Current directory: <ARCHIVED_REUSE>
+# Command line: vivado.exe -mode batch -source scripts/test_manual_system_final_contract_20261012.tcl -log reports/final_contract_20261012/vivado.log -journal reports/final_contract_20261012/vivado.jou
+# Log file: <ARCHIVED_REUSE>/reports/final_contract_20261012/vivado.log
+# Journal file: <ARCHIVED_REUSE>\reports/final_contract_20261012/vivado.jou
+# Running On: DESKTOP-08C4GNP, OS: Windows, CPU Frequency: 2995 MHz, CPU Physical cores: 14, Host memory: 16785 MB
+#-----------------------------------------------------------
+source scripts/test_manual_system_final_contract_20261012.tcl
+# set root [file normalize [file join [file dirname [info script]] ..]]
+# set_param general.maxThreads 2
+# create_project manual_system $root/build/final_contract_20261012 -part xc7z020clg400-1 -force
+create_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:13 . Memory (MB): peak = 1394.258 ; gain = 121.141
+# set_property target_language VHDL [current_project]
+# source $root/scripts/create_floating_ips.tcl
+## create_ip -name floating_point -vendor xilinx.com -library ip -version 7.1 -module_name manual_fp_add
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2022.2/data/ip'.
+## set_property -dict [list CONFIG.Operation_Type {Add_Subtract} CONFIG.Add_Sub_Value {Add} CONFIG.C_Compare_Operation {Programmable} CONFIG.A_Precision_Type {Single} CONFIG.C_A_Exponent_Width {8} CONFIG.C_A_Fraction_Width {24} CONFIG.Result_Precision_Type {Single} CONFIG.C_Result_Exponent_Width {8} CONFIG.C_Result_Fraction_Width {24} CONFIG.C_Optimization {Speed_Optimized} CONFIG.C_Mult_Usage {Full_Usage} CONFIG.Flow_Control {NonBlocking} CONFIG.Has_RESULT_TREADY {false} CONFIG.Maximum_Latency {false} CONFIG.C_Latency {6} CONFIG.C_Rate {1} CONFIG.Has_ACLKEN {true} CONFIG.Has_ARESETn {true} CONFIG.C_Has_UNDERFLOW {false} CONFIG.C_Has_OVERFLOW {false} CONFIG.C_Has_INVALID_OP {false} CONFIG.C_Has_DIVIDE_BY_ZERO {false} CONFIG.Has_A_TLAST {false} CONFIG.Has_A_TUSER {false} CONFIG.A_TUSER_Width {1} CONFIG.Has_B_TLAST {false} CONFIG.Has_B_TUSER {false} CONFIG.B_TUSER_Width {1} CONFIG.Has_OPERATION_TLAST {false} CONFIG.Has_OPERATION_TUSER {false} CONFIG.OPERATION_TUSER_Width {1} CONFIG.RESULT_TLAST_Behv {Null}] [get_ips manual_fp_add]
+## generate_target all [get_ips manual_fp_add]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'manual_fp_add'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'manual_fp_add'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'manual_fp_add'...
+INFO: [IP_Flow 19-1686] Generating 'C Simulation' target for IP 'manual_fp_add'...
+INFO: [IP_Flow 19-1686] Generating 'Test Bench' target for IP 'manual_fp_add'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'manual_fp_add'...
+## create_ip -name floating_point -vendor xilinx.com -library ip -version 7.1 -module_name manual_fp_mul
+## set_property -dict [list CONFIG.Operation_Type {Multiply} CONFIG.Add_Sub_Value {Both} CONFIG.C_Compare_Operation {Programmable} CONFIG.A_Precision_Type {Single} CONFIG.C_A_Exponent_Width {8} CONFIG.C_A_Fraction_Width {24} CONFIG.Result_Precision_Type {Single} CONFIG.C_Result_Exponent_Width {8} CONFIG.C_Result_Fraction_Width {24} CONFIG.C_Optimization {Speed_Optimized} CONFIG.C_Mult_Usage {Max_Usage} CONFIG.Flow_Control {NonBlocking} CONFIG.Has_RESULT_TREADY {false} CONFIG.Maximum_Latency {false} CONFIG.C_Latency {3} CONFIG.C_Rate {1} CONFIG.Has_ACLKEN {true} CONFIG.Has_ARESETn {true} CONFIG.C_Has_UNDERFLOW {false} CONFIG.C_Has_OVERFLOW {false} CONFIG.C_Has_INVALID_OP {false} CONFIG.C_Has_DIVIDE_BY_ZERO {false} CONFIG.Has_A_TLAST {false} CONFIG.Has_A_TUSER {false} CONFIG.A_TUSER_Width {1} CONFIG.Has_B_TLAST {false} CONFIG.Has_B_TUSER {false} CONFIG.B_TUSER_Width {1} CONFIG.Has_OPERATION_TLAST {false} CONFIG.Has_OPERATION_TUSER {false} CONFIG.OPERATION_TUSER_Width {1} CONFIG.RESULT_TLAST_Behv {Null}] [get_ips manual_fp_mul]
+## generate_target all [get_ips manual_fp_mul]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'manual_fp_mul'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'manual_fp_mul'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'manual_fp_mul'...
+INFO: [IP_Flow 19-1686] Generating 'C Simulation' target for IP 'manual_fp_mul'...
+INFO: [IP_Flow 19-1686] Generating 'Test Bench' target for IP 'manual_fp_mul'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'manual_fp_mul'...
+## create_ip -name floating_point -vendor xilinx.com -library ip -version 7.1 -module_name manual_fp_div
+## set_property -dict [list CONFIG.Operation_Type {Divide} CONFIG.Add_Sub_Value {Both} CONFIG.C_Compare_Operation {Programmable} CONFIG.A_Precision_Type {Single} CONFIG.C_A_Exponent_Width {8} CONFIG.C_A_Fraction_Width {24} CONFIG.Result_Precision_Type {Single} CONFIG.C_Result_Exponent_Width {8} CONFIG.C_Result_Fraction_Width {24} CONFIG.C_Optimization {Speed_Optimized} CONFIG.C_Mult_Usage {No_Usage} CONFIG.Flow_Control {NonBlocking} CONFIG.Has_RESULT_TREADY {false} CONFIG.Maximum_Latency {false} CONFIG.C_Latency {27} CONFIG.C_Rate {1} CONFIG.Has_ACLKEN {true} CONFIG.Has_ARESETn {true} CONFIG.C_Has_UNDERFLOW {false} CONFIG.C_Has_OVERFLOW {false} CONFIG.C_Has_INVALID_OP {false} CONFIG.C_Has_DIVIDE_BY_ZERO {false} CONFIG.Has_A_TLAST {false} CONFIG.Has_A_TUSER {false} CONFIG.A_TUSER_Width {1} CONFIG.Has_B_TLAST {false} CONFIG.Has_B_TUSER {false} CONFIG.B_TUSER_Width {1} CONFIG.Has_OPERATION_TLAST {false} CONFIG.Has_OPERATION_TUSER {false} CONFIG.OPERATION_TUSER_Width {1} CONFIG.RESULT_TLAST_Behv {Null}] [get_ips manual_fp_div]
+## generate_target all [get_ips manual_fp_div]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'manual_fp_div'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'manual_fp_div'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'manual_fp_div'...
+INFO: [IP_Flow 19-1686] Generating 'C Simulation' target for IP 'manual_fp_div'...
+INFO: [IP_Flow 19-1686] Generating 'Test Bench' target for IP 'manual_fp_div'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'manual_fp_div'...
+## create_ip -name floating_point -vendor xilinx.com -library ip -version 7.1 -module_name manual_fp_exp
+## set_property -dict [list CONFIG.Operation_Type {Exponential} CONFIG.Add_Sub_Value {Both} CONFIG.C_Compare_Operation {Programmable} CONFIG.A_Precision_Type {Single} CONFIG.C_A_Exponent_Width {8} CONFIG.C_A_Fraction_Width {24} CONFIG.Result_Precision_Type {Single} CONFIG.C_Result_Exponent_Width {8} CONFIG.C_Result_Fraction_Width {24} CONFIG.C_Optimization {Speed_Optimized} CONFIG.C_Mult_Usage {Medium_Usage} CONFIG.Flow_Control {NonBlocking} CONFIG.Has_RESULT_TREADY {false} CONFIG.Maximum_Latency {false} CONFIG.C_Latency {15} CONFIG.C_Rate {1} CONFIG.Has_ACLKEN {true} CONFIG.Has_ARESETn {true} CONFIG.C_Has_UNDERFLOW {false} CONFIG.C_Has_OVERFLOW {false} CONFIG.C_Has_INVALID_OP {false} CONFIG.C_Has_DIVIDE_BY_ZERO {false} CONFIG.Has_A_TLAST {false} CONFIG.Has_A_TUSER {false} CONFIG.A_TUSER_Width {1} CONFIG.Has_B_TLAST {false} CONFIG.Has_B_TUSER {false} CONFIG.B_TUSER_Width {1} CONFIG.Has_OPERATION_TLAST {false} CONFIG.Has_OPERATION_TUSER {false} CONFIG.OPERATION_TUSER_Width {1} CONFIG.RESULT_TLAST_Behv {Null}] [get_ips manual_fp_exp]
+## generate_target all [get_ips manual_fp_exp]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'manual_fp_exp'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'manual_fp_exp'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'manual_fp_exp'...
+INFO: [IP_Flow 19-1686] Generating 'C Simulation' target for IP 'manual_fp_exp'...
+INFO: [IP_Flow 19-1686] Generating 'Test Bench' target for IP 'manual_fp_exp'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'manual_fp_exp'...
+# set rtl_files [list $root/rtl/numeric_contract.vhd $root/rtl/network_arithmetic.vhd \
+#   $root/rtl/network_program.vhd $root/rtl/floating_alu.vhd $root/rtl/input_quantizer.vhd \
+#   $root/rtl/mac_engine.vhd $root/rtl/retained_code_cache.vhd $root/rtl/network_weights.vhd \
+#   $root/rtl/manual_network.vhd $root/rtl/axi_word_bridge.vhd \
+#   $root/rtl/control_registers.vhd $root/rtl/manual_accelerator.vhd]
+# add_files $rtl_files
+# set_property file_type {VHDL 2008} [get_files $rtl_files]
+# set configuration $root/build/final_contract_20261012/network_test_configuration.vhd
+# set stream [open $configuration w]
+# puts $stream "package network_test_configuration is"
+# puts $stream "constant DATA_PATH : string := \"$root/data/mmcbnu/\";"
+# puts $stream "constant TEST_LANES : positive := 2;"
+# puts $stream "constant TEST_REUSE : boolean := true;"
+# puts $stream "constant TEST_CACHE_CODES : positive := 39936;"
+# puts $stream "end package;"
+# close $stream
+# add_files -fileset sim_1 [list $configuration $root/tb/tb_manual_system.vhd]
+# set_property file_type {VHDL 2008} [get_files tb_manual_system.vhd]
+# set_property top manual_accelerator [get_filesets sources_1]
+# set_property top tb_manual_system [get_filesets sim_1]
+# set_property xsim.simulate.runtime all [get_filesets sim_1]
+# set_property xsim.elaborate.debug_level off [get_filesets sim_1]
+# update_compile_order -fileset sources_1
+# update_compile_order -fileset sim_1
+update_compile_order: Time (s): cpu = 00:00:00 ; elapsed = 00:00:14 . Memory (MB): peak = 1457.883 ; gain = 0.000
+# launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'tb_manual_system'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+WARNING: [Vivado 12-13277] Compiled library path does not exist: ''
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '<ARCHIVED_REUSE>/build/final_contract_20261012/manual_system.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-13660] Precompiled IP simulation library mode is enabled (default). The design IP libraries will be referenced from the compiled library path. Please note that if the precompiled version of the library is not found from the path or the IP is in locked state, then the library source files for these IPs will be compiled locally as part of the compile order.
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/Xilinx/Vivado/2022.2/tps/boost_1_72_0'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'C:/Xilinx/Vivado/2022.2/data/xsim/xsim.ini' copied to run dir:'<ARCHIVED_REUSE>/build/final_contract_20261012/manual_system.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_manual_system' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '<ARCHIVED_REUSE>/build/final_contract_20261012/manual_system.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_manual_system_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "<ARCHIVED_REUSE>/build/final_contract_20261012/manual_system.gen/sources_1/ip/manual_fp_exp/sim/manual_fp_exp.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module manual_fp_exp
+INFO: [VRFC 10-2263] Analyzing Verilog file "<ARCHIVED_REUSE>/build/final_contract_20261012/manual_system.gen/sources_1/ip/manual_fp_div/sim/manual_fp_div.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module manual_fp_div
+INFO: [VRFC 10-2263] Analyzing Verilog file "<ARCHIVED_REUSE>/build/final_contract_20261012/manual_system.gen/sources_1/ip/manual_fp_mul/sim/manual_fp_mul.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module manual_fp_mul
+INFO: [VRFC 10-2263] Analyzing Verilog file "<ARCHIVED_REUSE>/build/final_contract_20261012/manual_system.gen/sources_1/ip/manual_fp_add/sim/manual_fp_add.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module manual_fp_add
+INFO: [VRFC 10-2263] Analyzing Verilog file "<ARCHIVED_REUSE>/build/final_contract_20261012/manual_system.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+"xvhdl --incr --relax -prj tb_manual_system_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "<ARCHIVED_REUSE>/build/final_contract_20261012/network_test_configuration.vhd" into library xil_defaultlib
+INFO: [VRFC 10-163] Analyzing VHDL file "<ARCHIVED_REUSE>/rtl/numeric_contract.vhd" into library xil_defaultlib
+INFO: [VRFC 10-163] Analyzing VHDL file "<ARCHIVED_REUSE>/rtl/axi_word_bridge.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'axi_word_bridge'
+INFO: [VRFC 10-163] Analyzing VHDL file "<ARCHIVED_REUSE>/rtl/control_registers.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'control_registers'
+INFO: [VRFC 10-163] Analyzing VHDL file "<ARCHIVED_REUSE>/rtl/floating_alu.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'floating_alu'
+INFO: [VRFC 10-163] Analyzing VHDL file "<ARCHIVED_REUSE>/rtl/mac_engine.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'mac_engine'
+INFO: [VRFC 10-163] Analyzing VHDL file "<ARCHIVED_REUSE>/rtl/network_program.vhd" into library xil_defaultlib
+INFO: [VRFC 10-163] Analyzing VHDL file "<ARCHIVED_REUSE>/rtl/network_arithmetic.vhd" into library xil_defaultlib
+INFO: [VRFC 10-163] Analyzing VHDL file "<ARCHIVED_REUSE>/rtl/retained_code_cache.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'retained_code_cache'
+INFO: [VRFC 10-163] Analyzing VHDL file "<ARCHIVED_REUSE>/rtl/network_weights.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'network_weights'
+INFO: [VRFC 10-163] Analyzing VHDL file "<ARCHIVED_REUSE>/rtl/manual_network.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'manual_network'
+INFO: [VRFC 10-163] Analyzing VHDL file "<ARCHIVED_REUSE>/rtl/manual_accelerator.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'manual_accelerator'
+INFO: [VRFC 10-163] Analyzing VHDL file "<ARCHIVED_REUSE>/tb/tb_manual_system.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_manual_system'
+INFO: [USF-XSim-69] 'compile' step finished in '5' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '<ARCHIVED_REUSE>/build/final_contract_20261012/manual_system.sim/sim_1/behav/xsim'
+"xelab --incr --debug off --relax --mt 2 -L xil_defaultlib -L xbip_utils_v3_0_10 -L axi_utils_v2_0_6 -L xbip_pipe_v3_0_6 -L xbip_dsp48_wrapper_v3_0_4 -L xbip_dsp48_addsub_v3_0_6 -L xbip_dsp48_multadd_v3_0_6 -L xbip_bram18k_v3_0_6 -L mult_gen_v12_0_18 -L floating_point_v7_1_15 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_manual_system_behav xil_defaultlib.tb_manual_system xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe --incr --debug off --relax --mt 2 -L xil_defaultlib -L xbip_utils_v3_0_10 -L axi_utils_v2_0_6 -L xbip_pipe_v3_0_6 -L xbip_dsp48_wrapper_v3_0_4 -L xbip_dsp48_addsub_v3_0_6 -L xbip_dsp48_multadd_v3_0_6 -L xbip_bram18k_v3_0_6 -L mult_gen_v12_0_18 -L floating_point_v7_1_15 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_manual_system_behav xil_defaultlib.tb_manual_system xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_textio
+Compiling package std.env
+Compiling package xil_defaultlib.numeric_contract
+Compiling package xil_defaultlib.network_program
+Compiling package xil_defaultlib.network_test_configuration
+Compiling package xil_defaultlib.network_arithmetic
+Compiling package floating_point_v7_1_15.floating_point_v7_1_15_viv_comp
+Compiling package xbip_utils_v3_0_10.xbip_utils_v3_0_10_pkg
+Compiling package axi_utils_v2_0_6.axi_utils_v2_0_6_pkg
+Compiling package floating_point_v7_1_15.floating_point_v7_1_15_consts
+Compiling package ieee.math_real
+Compiling package floating_point_v7_1_15.floating_point_v7_1_15_exp_table...
+Compiling package mult_gen_v12_0_18.mult_gen_v12_0_18_pkg
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_signed
+Compiling package floating_point_v7_1_15.floating_point_v7_1_15_pkg
+Compiling package floating_point_v7_1_15.flt_utils
+Compiling package xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv_comp
+Compiling package unisim.vcomponents
+Compiling package ieee.vital_timing
+Compiling package ieee.vital_primitives
+Compiling package unisim.vpkg
+Compiling package xpm.vcomponents
+Compiling package vl.vl_types
+Compiling module xil_defaultlib.glbl
+Compiling architecture rtl of entity xil_defaultlib.control_registers [control_registers_default]
+Compiling architecture muxcy_v of entity unisim.MUXCY [muxcy_default]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=7,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_15.carry_chain [\carry_chain(c_xdevicefamily="zy...]
+Compiling architecture synth of entity floating_point_v7_1_15.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture xorcy_v of entity unisim.XORCY [xorcy_default]
+Compiling architecture struct of entity floating_point_v7_1_15.carry_chain [\carry_chain(c_xdevicefamily="zy...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=24,length=0,fast_in...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=16,length=0)\]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(acascreg=0,adreg=0,areg...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=4,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=48,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=24,length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_15.dsp48e1_wrapper [\dsp48e1_wrapper(c_part="xc7z020...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [delay_default]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(length=2)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=13)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=27)\]
+Compiling architecture synth of entity floating_point_v7_1_15.align_add_dsp48e1_sgl [\align_add_dsp48e1_sgl(c_xdevice...]
+Compiling architecture lut5_v of entity unisim.LUT5 [\LUT5(init="00000000000000001111...]
+Compiling architecture lut5_v of entity unisim.LUT5 [\LUT5(init="00000000000000000000...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=27,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=16)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=5)\]
+Compiling architecture rtl of entity floating_point_v7_1_15.lead_zero_encode_shift [\lead_zero_encode_shift(ab_fw=24...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=3,length=0)\]
+Compiling architecture lut6_v of entity unisim.LUT6 [\LUT6(init="11111110010101001011...]
+Compiling architecture lut5_v of entity unisim.LUT5 [\LUT5(init="00010001010111110000...]
+Compiling architecture lut5_v of entity unisim.LUT5 [\LUT5(init="11101110101000001111...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=2)\]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(adreg=0,bcascreg=0,breg...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=25,length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_15.dsp48e1_wrapper [\dsp48e1_wrapper(a_width=24,c_wi...]
+Compiling architecture rtl of entity floating_point_v7_1_15.norm_and_round_dsp48e1_sgl [\norm_and_round_dsp48e1_sgl(c_mu...]
+Compiling architecture lut5_v of entity unisim.LUT5 [\LUT5(init="10011001100110011001...]
+Compiling architecture lut5_v of entity unisim.LUT5 [\LUT5(init="11111111000000001111...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=9,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_15.carry_chain [\carry_chain(c_xdevicefamily="zy...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=8,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=9,length=3)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=10,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=4,fast_input=true)\]
+Compiling architecture fdre_v of entity unisim.FDRE [fdre_default]
+Compiling architecture fde_v of entity unisim.FDE [fde_default]
+Compiling architecture struct of entity floating_point_v7_1_15.carry_chain [\carry_chain(c_xdevicefamily="zy...]
+Compiling architecture synth of entity floating_point_v7_1_15.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(fast_input=true)\]
+Compiling architecture rtl of entity floating_point_v7_1_15.special_detect [\special_detect(c_xdevicefamily=...]
+Compiling architecture struct of entity floating_point_v7_1_15.carry_chain [\carry_chain(c_xdevicefamily="zy...]
+Compiling architecture synth of entity floating_point_v7_1_15.compare_gt [\compare_gt(c_xdevicefamily="zyn...]
+Compiling architecture synth of entity floating_point_v7_1_15.compare [\compare(c_xdevicefamily="zynq",...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=8)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=9)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=2,length=4,fast_inp...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(length=4,fast_input=true)...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(length=2,fast_input=true)...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=4,length=0,fast_inp...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(length=0,fast_input=true)...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=2,length=0,fast_inp...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=12,length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_15.flt_add_exp_sp [\flt_add_exp_sp(c_xdevicefamily=...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=23)\]
+Compiling architecture synth of entity floating_point_v7_1_15.flt_dec_op [\flt_dec_op(c_xdevicefamily="zyn...]
+Compiling architecture rtl of entity floating_point_v7_1_15.flt_add_dsp [\flt_add_dsp(c_xdevicefamily="zy...]
+Compiling architecture rtl of entity floating_point_v7_1_15.flt_add [\flt_add(c_xdevicefamily="zynq",...]
+Compiling module unisims_ver.x_lut1_mux2
+Compiling module unisims_ver.LUT1
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=32,length=0)\]
+Compiling architecture xilinx of entity floating_point_v7_1_15.floating_point_v7_1_15_viv [\floating_point_v7_1_15_viv(c_xd...]
+Compiling architecture xilinx of entity floating_point_v7_1_15.floating_point_v7_1_15 [\floating_point_v7_1_15(c_xdevic...]
+Compiling module xil_defaultlib.manual_fp_add
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(acascreg=0,adreg=0,alum...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=17,length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_15.dsp48e1_wrapper [\dsp48e1_wrapper(a_width=24,b_wi...]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(adreg=0,alumodereg=0,a_...]
+Compiling architecture rtl of entity floating_point_v7_1_15.dsp48e1_wrapper [\dsp48e1_wrapper(a_width=24,b_wi...]
+Compiling architecture struct of entity floating_point_v7_1_15.fix_mult_dsp48e1_sgl [\fix_mult_dsp48e1_sgl(registers=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.fix_mult [\fix_mult(c_xdevicefamily="zynq"...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=7)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=8,fast_input=true)\]
+Compiling architecture struct of entity floating_point_v7_1_15.carry_chain [\carry_chain(c_xdevicefamily="zy...]
+Compiling architecture struct of entity floating_point_v7_1_15.carry_chain [\carry_chain(c_xdevicefamily="zy...]
+Compiling architecture synth of entity floating_point_v7_1_15.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture rtl of entity floating_point_v7_1_15.special_detect [\special_detect(c_xdevicefamily=...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=2,fast_input=true)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=3,length=0,fast_inp...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=14,length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_15.flt_mult_exp [\flt_mult_exp(c_xdevicefamily="z...]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(acascreg=0,adreg=0,alum...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=30,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=18,length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_15.dsp48e1_wrapper [\dsp48e1_wrapper(a_width=30,b_wi...]
+Compiling architecture struct of entity floating_point_v7_1_15.flt_round_dsp_opt_full [\flt_round_dsp_opt_full(c_xdevic...]
+Compiling architecture rtl of entity floating_point_v7_1_15.flt_mult_round [\flt_mult_round(c_xdevicefamily=...]
+Compiling architecture synth of entity floating_point_v7_1_15.flt_dec_op_lat [\flt_dec_op_lat(c_xdevicefamily=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.flt_mult [\flt_mult(c_xdevicefamily="zynq"...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture xilinx of entity floating_point_v7_1_15.floating_point_v7_1_15_viv [\floating_point_v7_1_15_viv(c_xd...]
+Compiling architecture xilinx of entity floating_point_v7_1_15.floating_point_v7_1_15 [\floating_point_v7_1_15(c_xdevic...]
+Compiling module xil_defaultlib.manual_fp_mul
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=23,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=25,length=0,fast_in...]
+Compiling architecture struct of entity floating_point_v7_1_15.carry_chain [\carry_chain(c_xdevicefamily="zy...]
+Compiling architecture synth of entity floating_point_v7_1_15.flt_div_mant_addsub [\flt_div_mant_addsub(c_xdevicefa...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=26,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=25,fast_input=true)...]
+Compiling architecture struct of entity floating_point_v7_1_15.carry_chain [\carry_chain(c_xdevicefamily="zy...]
+Compiling architecture synth of entity floating_point_v7_1_15.flt_div_mant_addsub [\flt_div_mant_addsub(c_xdevicefa...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=26)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=26,length=12)\]
+Compiling architecture virtex of entity floating_point_v7_1_15.flt_div_mant [\flt_div_mant(c_xdevicefamily="z...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=10,length=2,fast_in...]
+Compiling architecture rtl of entity floating_point_v7_1_15.special_detect [\special_detect(c_xdevicefamily=...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(length=24,fast_input=true...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=2,length=2,fast_inp...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(length=25,fast_input=true...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=8,length=23)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(length=23,fast_input=true...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=3,length=22,fast_in...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=4,length=23,fast_in...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(length=22,fast_input=true...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=14)\]
+Compiling architecture rtl of entity floating_point_v7_1_15.flt_div_exp [\flt_div_exp(c_xdevicefamily="no...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=11,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=12,fast_input=true)...]
+Compiling architecture struct of entity floating_point_v7_1_15.carry_chain [\carry_chain(c_xdevicefamily="zy...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=11)\]
+Compiling architecture struct of entity floating_point_v7_1_15.carry_chain [\carry_chain(c_xdevicefamily="zy...]
+Compiling architecture struct of entity floating_point_v7_1_15.carry_chain [\carry_chain(c_xdevicefamily="zy...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=2,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_15.carry_chain [\carry_chain(c_xdevicefamily="zy...]
+Compiling architecture rtl of entity floating_point_v7_1_15.flt_round_bit [\flt_round_bit(c_xdevicefamily="...]
+Compiling architecture rtl of entity floating_point_v7_1_15.renorm_and_round_logic [\renorm_and_round_logic(c_xdevic...]
+Compiling architecture synth of entity floating_point_v7_1_15.flt_dec_op_lat [\flt_dec_op_lat(c_xdevicefamily=...]
+Compiling architecture virtex of entity floating_point_v7_1_15.flt_div [\flt_div(c_xdevicefamily="zynq",...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture xilinx of entity floating_point_v7_1_15.floating_point_v7_1_15_viv [\floating_point_v7_1_15_viv(c_xd...]
+Compiling architecture xilinx of entity floating_point_v7_1_15.floating_point_v7_1_15 [\floating_point_v7_1_15(c_xdevic...]
+Compiling module xil_defaultlib.manual_fp_div
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(alumodereg=0,bcascreg=2...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=43)\]
+Compiling architecture rtl of entity floating_point_v7_1_15.dsp48e1_wrapper [\dsp48e1_wrapper(a_width=17,b_wi...]
+Compiling architecture rtl of entity floating_point_v7_1_15.special_detect [\special_detect(c_xdevicefamily=...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(length=13)\]
+Compiling architecture struct of entity floating_point_v7_1_15.carry_chain [\carry_chain(c_xdevicefamily="zy...]
+Compiling architecture synth of entity floating_point_v7_1_15.compare_gt [\compare_gt(c_xdevicefamily="zyn...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=2,length=13,fast_in...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(length=14)\]
+Compiling architecture synth of entity floating_point_v7_1_15.flt_exp_specialcase [\flt_exp_specialcase(c_xdevicefa...]
+Compiling architecture struct of entity floating_point_v7_1_15.carry_chain [\carry_chain(c_xdevicefamily="ki...]
+Compiling architecture synth of entity floating_point_v7_1_15.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture rtl of entity floating_point_v7_1_15.special_detect [\special_detect(a_fw=24,op_delay...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay_s [\delay_s(width=10,length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay_s [\delay_s(width=9,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=2,length=3,fast_inp...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(length=3,fast_input=true)...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=2,length=2)\]
+Compiling architecture muxf7_v of entity unisim.MUXF7 [muxf7_default]
+Compiling architecture muxf8_v of entity unisim.MUXF8 [muxf8_default]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=6,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_15.carry_chain [\carry_chain(c_xdevicefamily="zy...]
+Compiling architecture synth of entity floating_point_v7_1_15.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture rtl of entity floating_point_v7_1_15.zero_det_sel [\zero_det_sel(c_xdevicefamily="z...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=34)\]
+Compiling architecture rtl of entity floating_point_v7_1_15.shift_msb_first [\shift_msb_first(a_width=24,resu...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=34,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(length=3)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=36,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_15.carry_chain [\carry_chain(c_xdevicefamily="zy...]
+Compiling architecture synth of entity floating_point_v7_1_15.flt_to_fix_conv [\flt_to_fix_conv(c_xdevicefamily...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(length=4)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=5,length=0)\]
+Compiling architecture lut4_v of entity unisim.LUT4 [\LUT4(init="1100110010010110")(0...]
+Compiling architecture lut4_v of entity unisim.LUT4 [\LUT4(init="1100110000111100")(0...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=11,fast_input=true)...]
+Compiling architecture synth of entity floating_point_v7_1_15.flt_log_addsub [\flt_log_addsub(c_xdevicefamily=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.flt_exp_ccm [\flt_exp_ccm(c_xdevicefamily="zy...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=36,length=0,fast_in...]
+Compiling architecture synth of entity floating_point_v7_1_15.flt_log_addsub [\flt_log_addsub(c_xdevicefamily=...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=36,fast_input=true)...]
+Compiling architecture synth of entity floating_point_v7_1_15.flt_log_addsub [\flt_log_addsub(c_xdevicefamily=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.flt_exp_ccm [\flt_exp_ccm(c_xdevicefamily="zy...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=33,length=3)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=34,fast_input=true)...]
+Compiling architecture synth of entity floating_point_v7_1_15.flt_log_addsub [\flt_log_addsub(c_xdevicefamily=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.flt_exp_e2A [\flt_exp_e2A(c_xdevicefamily="zy...]
+Compiling architecture rtl of entity floating_point_v7_1_15.flt_exp_e2zmzm1 [\flt_exp_e2zmzm1(c_xdevicefamily...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=8,length=8)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(length=7)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=8,length=2)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=12,length=2,fast_in...]
+Compiling architecture struct of entity floating_point_v7_1_15.carry_chain [\carry_chain(c_xdevicefamily="zy...]
+Compiling architecture struct of entity floating_point_v7_1_15.carry_chain [\carry_chain(c_xdevicefamily="zy...]
+Compiling architecture rtl of entity floating_point_v7_1_15.flt_round_bit [\flt_round_bit(c_xdevicefamily="...]
+Compiling architecture rtl of entity floating_point_v7_1_15.renorm_and_round_logic [\renorm_and_round_logic(c_xdevic...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=9,length=0,fast_inp...]
+Compiling architecture synth of entity floating_point_v7_1_15.flt_log_addsub [\flt_log_addsub(c_xdevicefamily=...]
+Compiling architecture struct of entity floating_point_v7_1_15.carry_chain [\carry_chain(c_xdevicefamily="zy...]
+Compiling architecture synth of entity floating_point_v7_1_15.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture synth of entity floating_point_v7_1_15.compare_ne_im [\compare_ne_im(c_xdevicefamily="...]
+Compiling architecture struct of entity floating_point_v7_1_15.carry_chain [\carry_chain(c_xdevicefamily="zy...]
+Compiling architecture synth of entity floating_point_v7_1_15.compare_gt [\compare_gt(c_xdevicefamily="zyn...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_15.delay [\delay(width=32)\]
+Compiling architecture synth of entity floating_point_v7_1_15.flt_exp_recomb [\flt_exp_recomb(c_xdevicefamily=...]
+Compiling architecture synth of entity floating_point_v7_1_15.flt_exp [\flt_exp(c_xdevicefamily="zynq",...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture xilinx of entity floating_point_v7_1_15.floating_point_v7_1_15_viv [\floating_point_v7_1_15_viv(c_xd...]
+Compiling architecture xilinx of entity floating_point_v7_1_15.floating_point_v7_1_15 [\floating_point_v7_1_15(c_xdevic...]
+Compiling module xil_defaultlib.manual_fp_exp
+Compiling architecture rtl of entity xil_defaultlib.floating_alu [floating_alu_default]
+Compiling architecture rtl of entity xil_defaultlib.retained_code_cache [\retained_code_cache(capacity_co...]
+Compiling module xpm.xpm_memory_base(MEMORY_TYPE=3,ME...
+Compiling module xpm.xpm_memory_sprom(MEMORY_SIZE=100...
+Compiling architecture rtl of entity xil_defaultlib.network_weights [\network_weights(weight_count=25...]
+Compiling architecture rtl of entity xil_defaultlib.mac_engine [mac_engine_default]
+Compiling architecture rtl of entity xil_defaultlib.manual_network [\manual_network(cache_codes=3993...]
+Compiling architecture rtl of entity xil_defaultlib.axi_word_bridge [axi_word_bridge_default]
+Compiling architecture rtl of entity xil_defaultlib.manual_accelerator [\manual_accelerator(cache_codes=...]
+Compiling architecture test of entity xil_defaultlib.tb_manual_system
+Built simulation snapshot tb_manual_system_behav
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:48 . Memory (MB): peak = 1467.664 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '48' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '<ARCHIVED_REUSE>/build/final_contract_20261012/manual_system.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_manual_system_behav -key {Behavioral:sim_1:Functional:tb_manual_system} -tclbatch {tb_manual_system.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source tb_manual_system.tcl
+Note: MANUAL_SYSTEM_AXI_FIRST_READ address=10000000
+Time: 537500 ps  Iteration: 0  Process: /tb_manual_system/memory_model  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1 pc=0
+Time: 1000638500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=10 pc=0
+Time: 10001638500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=20 pc=0
+Time: 20002738500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=30 pc=0
+Time: 30003838500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=40 pc=0
+Time: 40004938500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=50 pc=0
+Time: 50006038500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=60 pc=0
+Time: 60007138500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=70 pc=0
+Time: 70008238500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=80 pc=0
+Time: 80009338500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=90 pc=0
+Time: 90010438500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=100 pc=0
+Time: 100011538500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=110 pc=0
+Time: 110012638500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=120 pc=0
+Time: 120013738500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=130 pc=0
+Time: 130014838500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=140 pc=0
+Time: 140015938500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=150 pc=0
+Time: 150017038500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=160 pc=0
+Time: 160018138500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=170 pc=0
+Time: 170019238500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=180 pc=0
+Time: 180020338500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=190 pc=0
+Time: 190021438500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=200 pc=0
+Time: 200022538500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=210 pc=0
+Time: 210023638500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=220 pc=0
+Time: 220024738500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=230 pc=1
+Time: 230025838500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=240 pc=1
+Time: 240026938500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=250 pc=1
+Time: 250028038500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=260 pc=1
+Time: 260029138500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=270 pc=1
+Time: 270030238500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=280 pc=1
+Time: 280031338500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=290 pc=1
+Time: 290032438500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=300 pc=1
+Time: 300033538500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=310 pc=1
+Time: 310034638500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=320 pc=1
+Time: 320035738500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=330 pc=1
+Time: 330036838500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=340 pc=1
+Time: 340037938500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=350 pc=1
+Time: 350039038500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=360 pc=1
+Time: 360040138500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=370 pc=1
+Time: 370041238500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=380 pc=1
+Time: 380042338500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=390 pc=1
+Time: 390043438500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=400 pc=1
+Time: 400044538500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=410 pc=1
+Time: 410045638500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=420 pc=1
+Time: 420046738500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=430 pc=1
+Time: 430047838500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=440 pc=1
+Time: 440048938500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=450 pc=1
+Time: 450050038500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=460 pc=1
+Time: 460051138500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=470 pc=1
+Time: 470052238500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=480 pc=1
+Time: 480053338500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=490 pc=1
+Time: 490054438500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=500 pc=1
+Time: 500055538500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=510 pc=2
+Time: 510056638500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=520 pc=2
+Time: 520057738500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=530 pc=2
+Time: 530058838500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=540 pc=3
+Time: 540059938500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=550 pc=3
+Time: 550061038500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=560 pc=3
+Time: 560062138500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=570 pc=4
+Time: 570063238500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=580 pc=4
+Time: 580064338500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=590 pc=5
+Time: 590065438500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=600 pc=5
+Time: 600066538500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=610 pc=6
+Time: 610067638500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=620 pc=6
+Time: 620068738500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=630 pc=6
+Time: 630069838500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=640 pc=7
+Time: 640070938500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=650 pc=8
+Time: 650072038500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=660 pc=8
+Time: 660073138500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=670 pc=8
+Time: 670074238500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=680 pc=9
+Time: 680075338500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=690 pc=9
+Time: 690076438500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=700 pc=9
+Time: 700077538500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=710 pc=10
+Time: 710078638500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=720 pc=10
+Time: 720079738500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=730 pc=10
+Time: 730080838500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=740 pc=10
+Time: 740081938500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=750 pc=11
+Time: 750083038500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=760 pc=11
+Time: 760084138500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=770 pc=11
+Time: 770085238500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=780 pc=12
+Time: 780086338500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=790 pc=12
+Time: 790087438500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=800 pc=12
+Time: 800088538500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=810 pc=13
+Time: 810089638500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=820 pc=13
+Time: 820090738500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=830 pc=13
+Time: 830091838500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=840 pc=13
+Time: 840092938500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=850 pc=13
+Time: 850094038500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=860 pc=13
+Time: 860095138500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=870 pc=13
+Time: 870096238500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=880 pc=14
+Time: 880097338500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=890 pc=14
+Time: 890098438500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=900 pc=14
+Time: 900099538500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=910 pc=15
+Time: 910100638500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=920 pc=15
+Time: 920101738500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=930 pc=15
+Time: 930102838500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=940 pc=16
+Time: 940103938500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=950 pc=16
+Time: 950105038500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=960 pc=17
+Time: 960106138500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=970 pc=17
+Time: 970107238500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=980 pc=17
+Time: 980108338500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=990 pc=19
+Time: 990109438500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1000 pc=20
+Time: 1000110538500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1010 pc=20
+Time: 1010111638500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1020 pc=21
+Time: 1020112738500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1030 pc=22
+Time: 1030113838500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1040 pc=22
+Time: 1040114938500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1050 pc=23
+Time: 1050116038500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1060 pc=24
+Time: 1060117138500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1070 pc=25
+Time: 1070118238500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1080 pc=25
+Time: 1080119338500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1090 pc=26
+Time: 1090120438500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1100 pc=27
+Time: 1100121538500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1110 pc=29
+Time: 1110122638500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1120 pc=31
+Time: 1120123738500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1130 pc=32
+Time: 1130124838500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1140 pc=32
+Time: 1140125938500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1150 pc=33
+Time: 1150127038500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1160 pc=33
+Time: 1160128138500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1170 pc=33
+Time: 1170129238500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1180 pc=34
+Time: 1180130338500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1190 pc=34
+Time: 1190131438500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1200 pc=35
+Time: 1200132538500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1210 pc=36
+Time: 1210133638500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1220 pc=37
+Time: 1220134738500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1230 pc=37
+Time: 1230135838500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1240 pc=37
+Time: 1240136938500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1250 pc=38
+Time: 1250138038500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1260 pc=38
+Time: 1260139138500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1270 pc=39
+Time: 1270140238500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1280 pc=39
+Time: 1280141338500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1290 pc=40
+Time: 1290142438500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1300 pc=41
+Time: 1300143538500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1310 pc=41
+Time: 1310144638500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1320 pc=42
+Time: 1320145738500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1330 pc=44
+Time: 1330146838500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1340 pc=45
+Time: 1340147938500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1350 pc=46
+Time: 1350149038500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1360 pc=47
+Time: 1360150138500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1370 pc=49
+Time: 1370151238500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1380 pc=50
+Time: 1380152338500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1390 pc=53
+Time: 1390153438500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1400 pc=55
+Time: 1400154538500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1410 pc=56
+Time: 1410155638500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1420 pc=57
+Time: 1420156738500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1430 pc=57
+Time: 1430157838500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1440 pc=58
+Time: 1440158938500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1450 pc=59
+Time: 1450160038500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1460 pc=60
+Time: 1460161138500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1470 pc=61
+Time: 1470162238500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1480 pc=61
+Time: 1480163338500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1490 pc=62
+Time: 1490164438500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1500 pc=63
+Time: 1500165538500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1510 pc=64
+Time: 1510166638500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1520 pc=65
+Time: 1520167738500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1530 pc=68
+Time: 1530168838500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1540 pc=70
+Time: 1540169938500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1550 pc=73
+Time: 1550171038500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1560 pc=75
+Time: 1560172138500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1570 pc=80
+Time: 1570173238500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1580 pc=81
+Time: 1580174338500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1590 pc=82
+Time: 1590175438500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1600 pc=83
+Time: 1600176538500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1610 pc=85
+Time: 1610177638500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1620 pc=86
+Time: 1620178738500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1630 pc=88
+Time: 1630179838500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1640 pc=93
+Time: 1640180938500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1650 pc=94
+Time: 1650182038500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1660 pc=102
+Time: 1660183138500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1670 pc=105
+Time: 1670184238500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1680 pc=106
+Time: 1680185338500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1690 pc=109
+Time: 1690186438500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1700 pc=110
+Time: 1700187538500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1710 pc=115
+Time: 1710188638500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1720 pc=116
+Time: 1720189738500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1730 pc=119
+Time: 1730190838500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PROGRESS polls=1740 pc=122
+Time: 1740191938500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_MEMORY_PASS logits=600 reads=1255540 writes=1233205
+Time: 1743192562500 ps  Iteration: 0  Process: /tb_manual_system/memory_model  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+Note: MANUAL_SYSTEM_PASS class=184 cycles=0000000004277DB8 operators=123
+Time: 1743192563500 ps  Iteration: 0  Process: /tb_manual_system/stimulus  File: <ARCHIVED_REUSE>/tb/tb_manual_system.vhd
+$stop called at time : 1743192563500 ps
+run: Time (s): cpu = 00:00:01 ; elapsed = 02:06:47 . Memory (MB): peak = 1479.152 ; gain = 0.000
+xsim: Time (s): cpu = 00:00:01 ; elapsed = 02:06:49 . Memory (MB): peak = 1479.152 ; gain = 11.488
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_manual_system_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for all
+launch_simulation: Time (s): cpu = 00:00:02 ; elapsed = 02:07:45 . Memory (MB): peak = 1479.152 ; gain = 21.270
+# close_sim
+INFO: xsimkernel Simulation Memory Usage: 35480 KB (Peak: 35480 KB), Simulation CPU Usage: 7448249 ms
+INFO: [Simtcl 6-16] Simulation closed
+# close_project
+# exit
+INFO: [Common 17-206] Exiting Vivado at Mon Oct 12 22:11:09 2026...

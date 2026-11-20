@@ -1,0 +1,23 @@
+# Generated Vivado projects and vendor binaries
+build/
+vivado/
+.Xil/
+*.jou
+*.str
+*.dcp
+*.bit
+*.hwh
+*.dll
+*.so
+*.py[cod]
+__pycache__/
+.venv/
+# Locally restored model and biometric assets
+data/**
+!data/README.md
+*.bin
+*.pth
+*.npz
+# Fresh run logs; archived text evidence is tracked
+*.log
+!reports/archive/**/*.log

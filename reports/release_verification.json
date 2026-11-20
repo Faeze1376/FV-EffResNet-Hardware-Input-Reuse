@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "variant": "input_reuse",
+  "archived_files_verified": 69,
+  "rtl_and_testbench_identity": true,
+  "archived_full_system_pass": true,
+  "archived_board_qualification": true,
+  "private_model_assets_checked": false,
+  "scope": "Packaging/evidence verification; no fresh RTL simulation, synthesis or physical execution."
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "file": "data/mmcbnu/network_memory.hex",
+    "bytes": 3415530,
+    "sha256": "740039bee17878817c6417df57dcf85d8a6a196cfe042637981bf74778ef88c7"
+  },
+  {
+    "file": "data/mmcbnu/weights_packed.mem",
+    "bytes": 504668,
+    "sha256": "fea92f8d52a8174ca9c4b206b0382dbd50e67b61fe93f47fee764310a30c609f"
+  },
+  {
+    "file": "data/mmcbnu/logits.hex",
+    "bytes": 6000,
+    "sha256": "1cbb0f059866d9f9c3b954ee46d416bd346c44d28a58cd996deb1f36c04f0e2c"
+  },
+  {
+    "file": "data/mmcbnu/operator_reference.hex",
+    "bytes": 12332050,
+    "sha256": "d068dc108b042b35e9aeafc1c9fede7097826034371f44cc72aa6864969aabc0"
+  },
+  {
+    "file": "data/mmcbnu/manifest.json",
+    "bytes": 78338,
+    "sha256": "ddd803005229384b0dde7dfbfb13f01f8cdf184a2ac3ff0ac5e2b1c9d2ca6a36"
+  },
+  {
+    "file": "data/mmcbnu/execution_manifest.json",
+    "bytes": 82548,
+    "sha256": "152531b71b35a9d9eebacb3989a584c69cbf982dabdb93fa95fad2ab57bc93ce"
+  }
+]
